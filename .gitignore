@@ -1,0 +1,19 @@
+# Word lock and temp files
+~$*
+~WRL*.tmp
+*.tmp
+
+# Original Word source (PDFs are published; .docx kept private)
+*.docx
+
+# Build helpers (local only)
+_build_*.py
+_fix_*.py
+
+# OS metadata
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
